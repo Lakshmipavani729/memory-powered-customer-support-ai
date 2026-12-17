@@ -1,0 +1,3 @@
+Flask
+hindsight-client
+python-dotenv
